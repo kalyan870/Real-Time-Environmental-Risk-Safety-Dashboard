@@ -1,0 +1,11 @@
+[functions]
+directory = "netlify/functions"
+node_bundler = "esbuild"
+
+[build]
+publish = "."
+
+[[redirects]]
+from = "/api/weather"
+to = "/.netlify/functions/weather"
+status = 200
