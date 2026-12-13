@@ -1,5 +1,7 @@
 # Environmental Risk & Safety Dashboard
 
+[![GitHub repository](https://img.shields.io/badge/GitHub-kalyan870%2FReal-Time-Environmental-Risk-Safety-Dashboard-181717?style=flat-square&logo=github)](https://github.com/kalyan870/Real-Time-Environmental-Risk-Safety-Dashboard) [![Primary language](https://img.shields.io/badge/Primary%20language-HTML-2563eb?style=flat-square)](https://github.com/kalyan870/Real-Time-Environmental-Risk-Safety-Dashboard) [![Hosted preview](https://img.shields.io/badge/Hosted%20preview-Open-2ea44f?style=flat-square)](https://instant-forecast.netlify.app/)
+
 <p align="center"><strong>A responsive weather and outdoor-risk dashboard for checking current conditions, forecast, air quality, UV index, and rain radar.</strong></p>
 **Live link:** [https://instant-forecast.netlify.app/](https://instant-forecast.netlify.app/)
 
