@@ -7,6 +7,12 @@
 
 <p align="center">HTML · CSS · JavaScript · OpenWeather · Windy radar</p>
 
+## Live preview
+
+![Live screenshot of Environmental Risk & Safety Dashboard](docs/screenshots/live-preview.png)
+
+[Open the live app →](https://instant-forecast.netlify.app/)
+
 ## Project overview
 
 Search for a location or use browser geolocation to load weather conditions. The dashboard adds forecast cards, UV and air-quality indicators, saved favorite locations, theme switching, and a travel planner. Rain radar is embedded from Windy.
